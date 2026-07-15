@@ -44,3 +44,8 @@ data_iter = iter(dataloader)
 inputs, targets = next(data_iter)
 print("Inputs:\n", inputs)
 print("\nTargets:\n", targets)
+
+vocab_size = 200019
+output_dim = 256
+
+token_embedding_layer = torn.nn.Embedding(vocab_size, output_dim)
